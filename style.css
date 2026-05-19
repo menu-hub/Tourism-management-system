@@ -1,0 +1,431 @@
+/* ============================================= */
+/* style.css -Main stylesheet                     */
+/* GlobeTrek Adventures Tourism System            */
+/* ============================================= */
+
+/* ----RESET & BASE STYLES-----*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #def3f4fc;
+    color: #333;
+}
+
+/*----- Navigation--------- */
+nav a:hover {
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+/*------- Buttons----------- */
+button, .btn {
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+/* --------Cards-------------- */
+.package-card {
+    transition: transform 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ---------Table styles------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+}
+
+/* ------Responsive--------- */
+@media (max-width: 768px) {
+    nav div {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*-------- Alert messages----------- */
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.alert-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+
+/* ------Staff Container ------------*/
+.staff-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/*---------- Welcome Banner -----------*/
+.welcome-banner {
+    background: linear-gradient(135deg, #87CEEB, #1A2A4A);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.welcome-banner h2 {
+    margin-bottom: 10px;
+}
+
+/* -----------Stats Grid --------------*/
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: rgb(202, 244, 238);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.stat-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #1A2A4A;
+}
+
+/* --------Action Grid----------- */
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.action-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.action-card h3 {
+    color: #1A2A4A;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #87CEEB;
+}
+
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/*----------buttons----------------*/
+.btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Orange primary button */
+.btn-primary { background: #eca325; color: rgb(226, 13, 13); }
+.btn-primary:hover { background: #dc9c42; }
+
+/* Green success button */
+.btn-success { background: #28a745; color: rgb(213, 9, 9); }
+.btn-success:hover { background: #218838; }
+
+/* Red danger/delete button */
+.btn-danger { background: #dc3545; color: rgb(149, 1, 1); }
+.btn-danger:hover { background: #c82333; }
+
+/* Blue info button */
+.btn-info { background: #17a2b8; color: rgb(226, 14, 14); }
+.btn-info:hover { background: #138496; }
+
+/* Yellow warning button */
+.btn-warning { background: #ffc107; color: #1A2A4A; }
+.btn-warning:hover { background: #e0a800; }
+
+/* Gray secondary button */
+.btn-secondary { background: #6c757d; color: rgb(220, 9, 9); }
+.btn-secondary:hover { background: #5a6268; }
+
+/* --------------Tables------------- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.data-table th {
+    background: #bae6f6;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.data-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.data-table tr:hover {
+    background: #f5f5f5;
+}
+
+/*----------------- Status Badges------------------------- */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.status-confirmed { background: #d4edda; color: #155724; }
+.status-pending { background: #fff3cd; color: #856404; }
+.status-cancelled { background: #f8d7da; color: #721c24; }
+
+/* -----------------Forms ----------------------------*/
+.form-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #1A2A4A;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #FFA500;
+}
+
+/*------------------------- Packages Grid--------------------- */
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.package-card {
+    background: rgba(255, 255, 255, 0.99);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.package-image {
+    background: #cae8f5;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.package-info {
+    padding: 15px;
+}
+
+.package-title {
+    color: #1A2A4A;
+    margin-bottom: 10px;
+}
+
+.package-price {
+    color: #FFA500;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*------------------------ Search Bar----------------------------------- */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/*-------------------------- Alert Messages------------------------------------ */
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.alert-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/*------------------------ Section Header---------------------------------- */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* ---------------------Inquiry Card------------------------------------- */
+.inquiry-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.inquiry-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.inquiry-message {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.inquiry-reply {
+    background: #d4edda;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/*----------------------------- Responsive---------------------------------- */
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .actions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .packages-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .data-table {
+        font-size: 12px;
+    }
+    
+    .data-table th,
+    .data-table td {
+        padding: 8px;
+    }
+}
+/* For consistent image display */
+.package-image img,
+.tour-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.package-image img:hover,
+.tour-card img:hover {
+    transform: scale(1.05);
+}
+
+/* Fallback for missing images */
+img[src=""] {
+    display: none;
+}

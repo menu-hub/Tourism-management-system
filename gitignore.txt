@@ -1,0 +1,22 @@
+# Database configuration (IMPORTANT - don't share your passwords!)
+db_connect.php
+
+# XAMPP specific
+*.exe
+*.dll
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+error_log
+
+# Backup files
+*.bak
+*.sql
